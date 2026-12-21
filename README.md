@@ -125,11 +125,11 @@ The client now shows up on Intune. (I had an issue where the device was not appe
 
 **Compliance policy**
 
-The "Windows compliancy" policy I created was to check for Firewall, Microsoft Defender, and Real-time protection. Noncompliant devices are marked noncompliant immediately. The policy is assigned to all users.
+The "Windows compliancy" policy I created was to check for Firewall, Microsoft Defender, and Real-time protection. Noncompliant devices are marked noncompliant and the policy is set to assign to all users.
 <img width="1706" height="1313" alt="Screenshot 2026-12-17 152152" src="https://github.com/user-attachments/assets/47ca2db8-7578-47df-adbe-0492132ac9d1" />
 
 
-The client reports Compliant for the policy I created and the stock Intune Default Device Compliance Policy.
+The client reports "Compliant" for the policy I created and the stock Intune Default Device Compliance Policy.
 <img width="1702" height="903" alt="Screenshot 2026-12-17 152120" src="https://github.com/user-attachments/assets/8395fbb1-a9f3-4478-8716-bae71a9a30b3" />
 
 
@@ -148,11 +148,11 @@ Prohibits the access to Control Panel and PC settings. Wanted to try a Configura
 
 ## 7. Conditional Access
 
-Created a Conditional Access policy that requires a compliant device (Entra joined) to reach Office 365.
+Created a Conditional Access policy that requires a compliant device (Entra joined) to be able to reach Office 365.
 <img width="1692" height="646" alt="Screenshot 2026-12-19 161526" src="https://github.com/user-attachments/assets/3547d229-64b4-4319-b661-ccb8d285b1f7" />
 
 
-The result should be that a hybrid-joined, compliant device should be granted when opening and logging in to [Office.com](www.office.com) and blocked if the device is not hybrid joined. In the 2nd picture I attempted to log in on my Personal PC and was blocked because the device is noncompliant. Sign-in event show the report of the sign-in failure.
+The result should be that a hybrid-joined, compliant device should be granted access when opening and logging in to [Office.com](www.office.com) and blocked if the device is not hybrid joined. In the 2nd picture I attempted to log in on my personal PC and was blocked because the device is noncompliant. Sign-in event show the report of the sign-in failure.
 <img width="1711" height="969" alt="Screenshot 2026-12-17 155735" src="https://github.com/user-attachments/assets/ead778af-41b1-4ca7-a383-84a8860e8db6" />
 <img width="1712" height="1422" alt="1797544496810_image" src="https://github.com/user-attachments/assets/17e81b6d-6ed7-407a-a995-71a84308a28a" />
 <img width="1461" height="438" alt="Screenshot 2026-12-17 160239" src="https://github.com/user-attachments/assets/29860b3a-0315-4b29-b672-2252c8930883" />
