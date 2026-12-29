@@ -143,6 +143,7 @@ Prohibits the access to Control Panel and PC settings. Wanted to try a Configura
 <img width="1698" height="709" alt="Screenshot 2026-12-17 150304" src="https://github.com/user-attachments/assets/58360684-1a3d-4400-adcb-46517df2bd39" />
 <img width="1715" height="974" alt="Screenshot 2026-12-17 150317" src="https://github.com/user-attachments/assets/11a2dfb0-bec6-44b1-808a-390bc12abafd" />
 
+I was unable to get a policy to change the desktop wallpaper to an image I uploaded to blob storage. I kept getting an error and upon research it seems that because the machine is on Windows 11 Pro and not Enterprise. The Enterprise version unlocks extra policy features compared to Pro.
 
 ---
 
