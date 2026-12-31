@@ -158,6 +158,10 @@ The result should be that a hybrid-joined, compliant device should be granted ac
 <img width="1712" height="1422" alt="1797544496810_image" src="https://github.com/user-attachments/assets/17e81b6d-6ed7-407a-a995-71a84308a28a" />
 <img width="1461" height="438" alt="Screenshot 2026-12-17 160239" src="https://github.com/user-attachments/assets/29860b3a-0315-4b29-b672-2252c8930883" />
 
+
+Also enforced MFA.
+<img width="1709" height="1235" alt="Screenshot 2026-12-31 164543" src="https://github.com/user-attachments/assets/57abd662-c852-4a98-afc1-f98021147bcc" />
+
 ---
 
 ## 8. Single sign-on to Salesforce using SAML
